@@ -1,72 +1,100 @@
-# Hello, I'm Sarvika GM 👋
+# 👋 Hi, I'm Sarvika GM
 
-🎓 Information Technology Undergraduate | 💻 Aspiring Software Developer | 🚀 Tech Enthusiast
+### B.Tech Information Technology Student | Aspiring Software Developer
 
-I am a motivated B.Tech Information Technology student passionate about software development, problem-solving, and emerging technologies.
+<p align="left">
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+</p>
 
-## About Me
+## 👩‍💻 About Me
 
-- 🎓 Pursuing B.Tech in Information Technology
-- 📍 Tamil Nadu, India
-- 📚 Current CGPA: 7.82
-- 🌱 Currently learning Spring Boot and Backend Development
-- 💡 Interested in Artificial Intelligence, Data Science, and Software Engineering
-- 🔍 Actively practicing Data Structures and Algorithms
+I am a **B.Tech Information Technology student** with a strong interest in software development, problem-solving, artificial intelligence, and data science.
 
-## Technical Skills
+I enjoy learning new technologies, developing practical applications, and strengthening my programming and **Data Structures & Algorithms** skills through continuous practice.
 
-### Programming Languages
+* 🎓 B.Tech – Information Technology
+* 📊 Current CGPA: **7.82**
+* 💻 Interested in **Software Development & Backend Development**
+* 🤖 Exploring **Artificial Intelligence & Data Science**
+* 🧠 Practicing **Data Structures & Algorithms**
+* 🔨 Building projects to apply my technical knowledge
+* 📚 Committed to continuous learning and improvement
 
-- Java
-- Python
-- C++
-- JavaScript
+## 🛠️ Technical Skills
 
-### Web Technologies
+| Category             | Technologies                                                |
+| -------------------- | ----------------------------------------------------------- |
+| **Languages**        | Java, Python, C++, JavaScript                               |
+| **Web Technologies** | HTML, CSS                                                   |
+| **Core Concepts**    | Data Structures & Algorithms, Object-Oriented Programming   |
+| **Tools**            | Git, GitHub, Visual Studio Code, LeetCode                   |
+| **Interests**        | Software Development, Artificial Intelligence, Data Science |
 
-- HTML
-- CSS
+## 🚀 What I'm Currently Working On
 
-### Tools
+* 🔹 Improving my Java programming and problem-solving skills
+* 🔹 Learning **Spring Boot & REST API development**
+* 🔹 Strengthening Data Structures & Algorithms
+* 🔹 Exploring Artificial Intelligence and Data Science
+* 🔹 Building real-world software projects
+* 🔹 Learning best practices in Git and GitHub
 
-- Git & GitHub
-- Visual Studio Code
-- LeetCode
-  
-📂 Featured Projects
-🏥 Telemedicine Virtual Consultation Platform
+## 📂 Featured Projects
+
+### 🏥 Telemedicine Virtual Consultation Platform
 
 A software project focused on enabling virtual healthcare consultations and related services.
 
-Technologies: Java • Spring Boot • REST APIs • MySQL
+**Technologies:** Java • Spring Boot • REST APIs • MySQL
 
-💰 Education Loan Tracking System
+### 💰 Education Loan Tracking System
 
 A backend-oriented application for managing education loan-related information and operations.
 
-Technologies: Java • Spring Boot • MySQL • REST APIs
+**Technologies:** Java • Spring Boot • MySQL • REST APIs
 
-More projects will be added as I continue building and learning.
+> More projects will be added as I continue building and learning.
 
-## Certifications
+## 🏆 Certifications & Achievements
 
-🏅 Python for Data Science, AI & Development  
-🏅 Google Coursera Certification in Python  
-🏅 Python by Example Course Completion  
-🏅 NPTEL Course Completion
+* 🏅 Python for Data Science, AI & Development
+* 🏅 Google Coursera Certification in Python
+* 🏅 Python by Example – Course Completion
+* 🏅 NPTEL Course Completion
+* 🧩 Active coding practice through LeetCode
 
-## Goals for 2026
+## 📈 My Development Goals
 
-- Build impactful software projects
-- Master Spring Boot and REST APIs
-- Improve DSA and competitive programming skills
-- Contribute to open-source projects
-- Explore AI and Data Science applications
+```text
+✓ Strengthen Java & Spring Boot
+✓ Master Data Structures & Algorithms
+✓ Build scalable REST APIs
+✓ Develop meaningful real-world projects
+✓ Explore AI & Data Science
+✓ Contribute to Open Source
+✓ Continuously improve as a Software Developer
+```
 
-## Connect With Me
+## 🌐 Connect With Me
 
-📧 Email: sarvikagm0709@gmail.com
+<p align="left">
+  <a href="mailto:sarvikagm0709@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  <a href="https://linkedin.com/in/Sarvika-GM">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+</p>
 
-💼 LinkedIn: linkedin.com/in/Sarvika-GM
+## 💡 My Philosophy
 
-⭐ Always eager to learn, collaborate, and create innovative solutions through technology.
+> **Learn continuously. Build consistently. Solve problems. Grow every day.**
+
+---
+
+⭐ **Thanks for visiting my profile!**
