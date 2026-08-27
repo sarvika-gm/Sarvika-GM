@@ -16,14 +16,6 @@ I enjoy understanding how things work, solving programming problems, and buildin
 
 My current learning journey revolves around **Java, Spring Boot, Data Structures & Algorithms, and backend development**, while continuing to explore **Artificial Intelligence and Data Science**.
 
-```text
-Learning        → Building        → Solving        → Improving
-     ↓                ↓                ↓                ↓
-  New skills      Real projects       DSA         Continuous growth
-```
-
----
-
 ## 🎓 Education
 
 **Bachelor of Technology — Information Technology**
@@ -103,54 +95,6 @@ A software application designed around managing and tracking education-loan-rela
 * **Python by Example — Course Completion**
 * **NPTEL — Course Completion**
 * **LeetCode — Active Coding Practice**
-
----
-
-## 🧠 How I Approach Development
-
-```text
-Understand the problem
-        ↓
-Break it into smaller parts
-        ↓
-Design a simple solution
-        ↓
-Write clean & understandable code
-        ↓
-Test and improve
-        ↓
-Learn from the result
-```
-
-I believe good development isn't only about writing code — it's about **understanding the problem behind the code**.
-
----
-
-## 📊 Developer Journey
-
-```text
-Programming
-     │
-     ├── Java ────────────────┐
-     │                        │
-     ├── Python               │
-     │                        ├── Software Development
-     ├── C++                  │
-     │                        │
-     └── JavaScript ──────────┘
-                              │
-                              ├── Backend Development
-                              │
-                              ├── REST APIs
-                              │
-                              └── Real-world Projects
-
-DSA ────────────────→ Problem Solving
-
-AI + Data Science ──→ Future Exploration
-```
-
----
 
 ## 🌱 2026 Goals
 
